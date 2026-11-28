@@ -14,8 +14,8 @@ A bachelor thesis project (Computer Science and Technology, NJUPT). The system t
 4. If the student **fails an item**, the system distrusts the quiz guesses under it and **re-plans**.
 5. A website shows the quiz, the path, and the course graph.
 
-![Website screenshot](docs/figures/fig_web_result.png)
-<!-- PLACEHOLDER: website result screen with the path in green on the graph -->
+![Website screenshot 1](docs/figures/fig_web_result.png)
+![Website screenshot 2](docs/figures/fig_web_graph.png)
 
 ---
 
@@ -39,9 +39,6 @@ teacher JSON  ->  Neo4j (graph)  ->  path engine (Python)  ->  FastAPI  ->  Reac
 | Graph review | edge labeling | `make_sample.py`, `validate_edges.py`, `make_full_review.py`, `merge_labels.py`, `reviewed.py`, `reviewed2.py` |
 | Backend | FastAPI | `api.py` |
 | Frontend | React, Vite, ECharts | `frontend/` |
-
-![Architecture](docs/figures/fig_architecture.png)
-<!-- PLACEHOLDER: optional architecture diagram -->
 
 ---
 
@@ -123,7 +120,6 @@ All experiments use simulated students (300 to 500 per target) with assumed lear
 Raw ancestors with all arrows: Hadoop 51, task scheduling 59, OpenStack 61, Spark 61.
 
 ![Spark raw prerequisites](docs/figures/fig_spark_raw_prereqs.png)
-<!-- PLACEHOLDER: table of the 61 raw prerequisites -->
 
 ### 6.2 Graph path vs slide order (items to study)
 
@@ -134,7 +130,6 @@ Raw ancestors with all arrows: Hadoop 51, task scheduling 59, OpenStack 61, Spar
 | OpenStack architecture | 115 | 56 | 35 |
 
 ![Path comparison](docs/figures/fig_path_comparison.png)
-<!-- PLACEHOLDER: bar chart -->
 
 ### 6.3 Simulator (3 attempts, strong edges)
 
@@ -151,7 +146,6 @@ Same final outcome in far less time. Strong edges beat all edges (for example 79
 27 settings (p_ok 0.8/0.9/0.95, p_missing 0.2/0.35/0.5, tries 2/3/4): time saved 64.2% to 66.2% (mean 65.3%); success gap between graph and slide order -2.3 to +2.6 points (mean +0.2).
 
 ![Sensitivity](docs/figures/fig_sensitivity.png)
-<!-- PLACEHOLDER: two histograms -->
 
 Limit: this shows the saving is robust to the learning assumptions. It does not validate the graph edges.
 
@@ -180,7 +174,6 @@ With only 50% of the study time, share of items mastered: course order 50.2%, gl
 Re-planning repairs the quiz's wrong guesses for about 5% extra time. API demo: a student claiming 7 known items had 17 items left; after failing Hadoop简介 the system distrusted 云计算 and MapReduce and the list grew to 19.
 
 ![Re-planning demo](docs/figures/fig_replan_demo.png)
-<!-- PLACEHOLDER: terminal output of the re-planning demo -->
 
 ### 6.8 Edge validation
 
@@ -215,8 +208,7 @@ docker exec -it kg-postgres psql -U thesis -d learning \
   -c "SELECT ts, kind, target, edge_set, item, value FROM events ORDER BY id DESC LIMIT 10;"
 ```
 
-![Event log](docs/figures/fig_postgres_events.png)
-<!-- PLACEHOLDER: screenshot of the events query output -->
+![Event log](docs/figures/interaction_logging.png)
 
 ---
 
