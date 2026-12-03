@@ -233,7 +233,7 @@ docker exec -it kg-postgres psql -U thesis -d learning \
 
 ---
 
-## 8. Limitations (be honest in the thesis)
+## 8. Limitations
 
 - Graph edges were auto-generated from slide order; edge labels are an AI first pass, **not** expert-validated.
 - Difficulty and minutes are estimates, not measured.
