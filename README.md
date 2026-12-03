@@ -2,7 +2,7 @@
 
 A bachelor thesis project (Computer Science and Technology, NJUPT). The system takes a cloud computing course knowledge graph, asks a student a few adaptive quiz questions, and returns a shorter, personalized study order for a chosen target topic. It re-plans when the student fails an item.
 
-> **Status:** working demo (graph, path engine, adaptive quiz, re-planning, API, website, PostgreSQL logging). Not yet done: classmate pilot, expert review of the graph, written thesis.
+> **Status:** working demo (graph, path engine, adaptive quiz, re-planning, API, website, PostgreSQL logging).
 
 ---
 
